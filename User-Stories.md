@@ -9,7 +9,7 @@ Template: As a [user], I want [function] so I can [value].
 
 * As a player, I want to be able to deal four new  cards, so I can begin/continue to playing the game
 
-* As a player, new cards to be delt to me so I can continue playing the game
+* [As a player, I want new cards to be dealt so I can continue to play the game.](https://github.com/cs361-W16/Group19/wiki/User-Story-%231)
 
 * As a player, I want to be able remove cards so I can continue playing the game
 
