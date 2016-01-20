@@ -11,7 +11,7 @@ Template: As a [user], I want [function] so I can [value].
 
 * [As a player, I want new cards to be dealt so I can continue to play the game.](https://github.com/cs361-W16/Group19/wiki/User-Story-%232)
 
-* As a player, I want to be able remove cards so I can continue playing the game
+* [As a player, I want to be able remove cards so I can continue playing the game.](https://github.com/cs361-W16/Group19/wiki/User-Story-%233)
 
 * As a player, I want to move a  card so I can continue playing  the game
 
