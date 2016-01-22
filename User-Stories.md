@@ -18,8 +18,6 @@ User stories should follow the ***INVEST*** protocol; INVEST stands for Independ
 
 * [As a player, I want to be able to start a new game, so I can keep  playing.](https://github.com/cs361-W16/Group19/wiki/User-Story-%234)
 
-* [As a player, I want to be able to view all the cards, so I can be successful in the game.](https://github.com/cs361-W16/Group19/wiki/User-Story-%235)
-
 ### In Development:
 
 * As a player,  I want access to the help menu so I can be successful in the game
