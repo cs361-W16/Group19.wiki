@@ -6,13 +6,16 @@ As a player, I want to be able remove cards so I can continue playing the game.
 
 ## Conversation:
 
-* I: Depends on the remove function
+* I: Mostly independent - relies on dealing (but so does the entire game)
 * N: n/a
-* V: Not of highest priority, but would make it easier for the user to win
+* V: High priority, game cannot be played w/o the discard function
 * E: n/a
-* S: 
-* T: A card is moved to an empty column
+* S: Yes
+* T: Test that the card has been deleted
+
+Allow the user to enter the column number of the card they want to discard
+A button that confirms the decision
 
 ## Confirmation:
 
-Users can select the top card of a column and move it to another empty column
+The card that was discarded is now longer displayed on the board
