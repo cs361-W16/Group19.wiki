@@ -19,7 +19,7 @@ Testable - we tested our code, had conversations and had a confirmations
 
 Conversation: Allow the user to enter the column number of the card they want to move, when any of the four spaces are blank. Any of the top three cards can be moved. Allow the user to enter the column number of where they want to move to. A button that can confirms that decision.
 
-Confirmation: Users can select the top card of a column and move it to an empty column.
+Confirmation: Users can select the top card of a column and move it to an empty column. Have a negation test,  where the users asks to move a wrong card that cannot be moved to move into blank space.
 
 ## Conversation:
 
