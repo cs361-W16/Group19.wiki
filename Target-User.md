@@ -1,1 +1,1 @@
-Text Wars Episode III: Revenge of the Test!
+Distracted worker drone? Bored college student? Poor unlucky child silly enough to think they can win this game?
