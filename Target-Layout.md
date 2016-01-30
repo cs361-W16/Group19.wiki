@@ -1,1 +1,1 @@
-Test text part 2!
+Vertical? Horizontal? Show removed cards, help? Deal button? Drag and drop?
